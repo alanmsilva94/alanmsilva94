@@ -42,6 +42,13 @@ public class AlanMoura {
 - 🧠 Exercícios de lógica e algoritmos da faculdade
 - 🌱 Meus primeiros passos em aplicações Full Stack
 
+
+<!-- ═══════════════════ IA GENERATIVA ═══════════════════ -->
+## `> ia_generativa`
+A maioria dos projetos aqui foi desenvolvida com assistência de IA generativa: eu defini o problema, a arquitetura e as regras de negócio, revisei o código, testei e ajustei.
+Os exercícios em Python e os projetos em Java foram feitos sem IA, durante o técnico no Senac e a graduação em ADS.
+
+
 <!-- ═══════════════════ TECNOLOGIAS ═══════════════════ -->
 ## `> stack`
 
@@ -143,7 +150,7 @@ public class AlanMoura {
 ## `> conectar`
 
 <p align="center">
-  <a href="https://linkedin.com/in/alan-moura-718a35160">
+    <a href="https://www.linkedin.com/in/alan-moura94">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=a855f7" alt="LinkedIn"/>
   </a>
   <a href="https://instagram.com/eo_moura">
