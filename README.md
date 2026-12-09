@@ -66,6 +66,42 @@ Os exercícios em Python e os projetos em Java foram feitos sem IA, durante o t�
 ## `> projetos`
 
 <table align="center">
+    <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/erp-controladoria-financeiro"><b>📂 erp-controladoria-financeiro</b></a><br/>
+      <sub>ERP em Google Apps Script para Controladoria e Financeiro: máquinas de cartão, extratos e permissões.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Apps Script"/> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/controle-de-adiantamentos"><b>📂 controle-de-adiantamentos</b></a><br/>
+      <sub>Contas a Pagar: adiantamentos a fornecedores até a conferência da NF.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Apps Script"/> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/formularios-maquinas-cartao"><b>📂 formularios-maquinas-cartao</b></a><br/>
+      <sub>Formulários públicos e painel da coleta de máquinas de cartão, ligados ao ERP.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Apps Script"/> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/jobmatch-ats"><b>📂 jobmatch-ats</b></a><br/>
+      <sub>Calcula o match entre currículo e vaga e gera versão ATS friendly, sem inventar experiência.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="CSS"/>
+    </td>
+  </tr>
+    <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/MeuFinanceiro"><b>📂 MeuFinanceiro</b></a><br/>
+      <sub>App local de finanças pessoais: contas, receitas, despesas, cartões e investimentos.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="CSS"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/alanmsilva94/cesta-viva"><b>📂 cesta-viva</b></a><br/>
+      <sub>MVP de assinatura de orgânicos: landing, plano personalizado e pedido via WhatsApp.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="CSS"/>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/alanmsilva94/sistema-pagamentos-spring"><b>📂 sistema-pagamentos-spring</b></a><br/>
@@ -78,30 +114,7 @@ Os exercícios em Python e os projetos em Java foram feitos sem IA, durante o t�
       <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Apps Script"/> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/alanmsilva94/gestao-maquinas-cartao"><b>📂 gestao-maquinas-cartao</b></a><br/>
-      <sub>Sistema offline para gerir máquinas de cartão e trocas (MVC, IndexedDB, SheetJS).</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/IndexedDB-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="IndexedDB"/> <img src="https://img.shields.io/badge/MVC-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="MVC"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/alanmsilva94/dashboard-cartoes-corporativos"><b>📂 dashboard-cartoes-corporativos</b></a><br/>
-      <sub>Controle de cartões de crédito corporativos com Chart.js e SheetJS.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/Chart.js-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Chart.js"/> <img src="https://img.shields.io/badge/SheetJS-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="SheetJS"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/alanmsilva94/dashboard-fluxo-de-caixa"><b>📂 dashboard-fluxo-de-caixa</b></a><br/>
-      <sub>Fluxo de caixa: entradas, saídas, resultado e setores com gráficos interativos.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="CSS"/>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/alanmsilva94/dashboard-maquinas-cartoes"><b>📂 dashboard-maquinas-cartoes</b></a><br/>
-      <sub>Receita de máquinas de cartão por localidade e estado (MVC, Plotly).</sub><br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="JavaScript"/> <img src="https://img.shields.io/badge/Plotly-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="Plotly"/> <img src="https://img.shields.io/badge/MVC-0d1117?style=flat-square&labelColor=0d1117&color=3b0764" alt="MVC"/>
-    </td>
-  </tr>
+  
 </table>
 
 <p align="center">
